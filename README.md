@@ -3,8 +3,8 @@
 Two customer-operations tools that run on a local LLM, each with its own measured accuracy:
 
 1. **Ticket triage and auto-resolution.** It reads a support ticket, categorizes and routes it, and either
-   answers it from the help center or sends it to the right queue with a reason. It never answers what a
-   person should handle.
+   answers it from the help center or sends it to the right queue with a reason. It's built to leave
+   anything a person should handle to a person.
 2. **Survey comment analyzer.** It tags NPS comments by theme, sentiment, and "someone should call this
    customer," computes NPS by month and plan, and writes a leadership summary whose numbers are checked
    against the data.
